@@ -57,6 +57,13 @@ OVERRIDE_FRONTPAGE_SEARCH_PLACEHOLDER = _(
 OVERRIDE_FRONTPAGE_SHOW_NEW_COMMUNITIES = True
 """Show the "New communities" tab next to "Recent uploads" on the frontpage."""
 
+OVERRIDE_SHOW_COMMUNITIES_MENU = True
+"""Show the "Communities" menu in the navbar.
+
+False hides the menu, for instances that do not use communities (together
+with ``OVERRIDE_FRONTPAGE_SHOW_NEW_COMMUNITIES = False``). The communities
+pages stay reachable by URL; this only changes the navigation."""
+
 OVERRIDE_REASONS_PARTNER = "CERN"
 """Trusted partner name shown in the 'Why use X?' reasons strip on the frontpage."""
 
