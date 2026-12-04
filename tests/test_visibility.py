@@ -8,9 +8,17 @@ from types import SimpleNamespace
 
 import pytest
 from flask import Flask, g
+from flask_menu import Menu, current_menu
 
 from invenio_override import InvenioOverride
-from invenio_override.visibility import is_visible, public_entries, visible_entries
+from invenio_override.visibility import (
+    current_roles,
+    is_visible,
+    menu_entry_visible,
+    menu_rule,
+    public_entries,
+    visible_entries,
+)
 
 
 @pytest.fixture()
@@ -84,3 +92,49 @@ def test_public_entries_strips_visibility_keys(app):
 def test_communities_menu_is_shown_by_default(app):
     """Existing instances keep the Communities menu without a config change."""
     assert app.config["OVERRIDE_SHOW_COMMUNITIES_MENU"] is True
+
+
+@pytest.fixture()
+def menu_app():
+    """Flask application with Flask-Menu and two registered entries."""
+    app = Flask("testapp")
+    Menu(app)
+    InvenioOverride(app)
+    with app.app_context():
+        current_menu.submenu("main.archive").register(
+            text="Archive",
+            external_url="/archive",
+            visible_when=lambda: "archive" in current_roles(),
+        )
+        current_menu.submenu("plus.deposit").register(
+            text="New upload", external_url="/uploads/new"
+        )
+    app.config["OVERRIDE_VISIBILITY_RULES"] = {
+        "can_archive": menu_rule("main.archive"),
+        "can_deposit": menu_rule("plus.deposit"),
+        "unregistered": menu_rule("main.nobody"),
+    }
+    return app
+
+
+def test_menu_rule_follows_visible_when(menu_app):
+    """A menu rule passes where the menu entry shows."""
+    with menu_app.test_request_context():
+        g.identity = _identity("archive")
+        assert is_visible({"url": "/archive", "visible": "can_archive"})
+        assert is_visible({"url": "/uploads/new", "visible": "can_deposit"})
+    with menu_app.test_request_context():
+        g.identity = _identity("student")
+        assert not is_visible({"url": "/archive", "visible": "can_archive"})
+        assert is_visible({"url": "/uploads/new", "visible": "can_deposit"})
+
+
+def test_menu_rule_fails_closed(menu_app, app):
+    """An unregistered entry and an app without Flask-Menu hide the entry."""
+    with menu_app.test_request_context():
+        g.identity = _identity("archive")
+        assert not is_visible({"url": "/x", "visible": "unregistered"})
+        # asking did not create the entry
+        assert current_menu.submenu("main.nobody", auto_create=False) is None
+    with app.test_request_context():
+        assert not menu_entry_visible("main.archive")

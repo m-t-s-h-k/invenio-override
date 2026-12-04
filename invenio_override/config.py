@@ -118,11 +118,18 @@ entry stays hidden. The default holds the rules of the default dashboard
 entries. An instance extends it in its own configuration::
 
     from invenio_override.config import OVERRIDE_VISIBILITY_RULES
+    from invenio_override.visibility import menu_rule
 
     OVERRIDE_VISIBILITY_RULES = {
         **OVERRIDE_VISIBILITY_RULES,
         "can_archive": can_archive,
+        # whoever sees the "New community" entry of the "+" menu
+        "can_create_community": menu_rule("plus.community"),
     }
+
+``menu_rule`` follows a menu entry registered with Flask-Menu, including
+its ``visible_when``, so an entry can share the permission check of a
+menu entry the instance or a module registers anyway.
 """
 
 OVERRIDE_FOOTER_BACKGROUND = None

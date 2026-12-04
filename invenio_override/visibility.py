@@ -13,8 +13,15 @@ An entry can restrict who sees it with two optional fields:
 
 All checks run server side, hidden entries never reach the client. The
 rules below are the defaults of ``OVERRIDE_VISIBILITY_RULES``.
+
+``menu_rule`` turns an entry of the Flask-Menu menu into a rule: an
+instance that registers its own menu entries with ``visible_when`` (or
+relies on the ones of InvenioRDM and its modules) shows a config driven
+entry to exactly the visitors who see that menu entry, without a second
+copy of the check.
 """
 
+from collections.abc import Callable
 from types import SimpleNamespace
 
 from flask import current_app, g
@@ -94,6 +101,33 @@ def can_upload_oer() -> bool:
     )
 
 
+def menu_entry_visible(path: str) -> bool:
+    """Check whether the menu entry at the dotted path shows for the visitor.
+
+    The entry has to be registered and its ``visible_when`` has to pass. A
+    path nobody registered and an app without Flask-Menu fail closed.
+    """
+    if "menu" not in current_app.extensions:
+        return False
+    entry = current_menu.submenu(path, auto_create=False)
+    return bool(entry is not None and entry.visible)
+
+
+def menu_rule(path: str) -> Callable[[], bool]:
+    """Visibility rule that follows the menu entry at the dotted path.
+
+    For ``OVERRIDE_VISIBILITY_RULES``, e.g. ``menu_rule("plus.community")``
+    follows the "New community" entry of invenio-communities and with it
+    the permission to create communities.
+    """
+
+    def rule() -> bool:
+        return menu_entry_visible(path)
+
+    rule.__name__ = f"menu_rule({path!r})"
+    return rule
+
+
 def is_curator() -> bool:
     """Visibility rule: the curation overview is in the visitor's menu."""
-    return bool(current_menu.submenu("dashboard").submenu("curation-overview").visible)
+    return menu_entry_visible("dashboard.curation-overview")
