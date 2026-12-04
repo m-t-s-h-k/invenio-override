@@ -122,22 +122,27 @@
         <span></span><span></span><span></span>
       </button>
       <div class="header-mobile-nav">
+        {# Without a visible entry the link leads to the overview, no empty menu #}
+        {%- set dashboard_menu = override_dashboard_entries or not current_user.is_authenticated %}
         <div class="header-topbar-dropdown">
           <a href="/me/overview" class="header-topbar-link">
-            {{ _("Dashboard") }} <span class="topbar-arrow"></span>
+            {{ _("Dashboard") }}
+            {% if dashboard_menu %}<span class="topbar-arrow"></span>{% endif %}
           </a>
-          <div class="header-topbar-dropdown-menu">
-            {% if current_user.is_authenticated %}
-              {# OVERRIDE_DASHBOARD_ENTRIES, already filtered by visibility #}
-              {% for entry in override_dashboard_entries %}
-                {% if entry.divider_before %}<div class="header-topbar-dropdown-divider"></div>{% endif %}
-                <a href="{{ entry.url }}" class="header-topbar-dropdown-item">{{ entry.title }}</a>
-              {% endfor %}
-            {% else %}
-              <a href="{{ url_for_security('login', next=request.path) }}"
-                 class="header-topbar-dropdown-item">{{ _("Log in for more features") }}</a>
-            {% endif %}
-          </div>
+          {%- if dashboard_menu %}
+            <div class="header-topbar-dropdown-menu">
+              {% if current_user.is_authenticated %}
+                {# OVERRIDE_DASHBOARD_ENTRIES, already filtered by visibility #}
+                {% for entry in override_dashboard_entries %}
+                  {% if entry.divider_before %}<div class="header-topbar-dropdown-divider"></div>{% endif %}
+                  <a href="{{ entry.url }}" class="header-topbar-dropdown-item">{{ entry.title }}</a>
+                {% endfor %}
+              {% else %}
+                <a href="{{ url_for_security('login', next=request.path) }}"
+                   class="header-topbar-dropdown-item">{{ _("Log in for more features") }}</a>
+              {% endif %}
+            </div>
+          {%- endif %}
         </div>
         {%- if config.get('OVERRIDE_SHOW_COMMUNITIES_MENU', True) %}
           <div class="header-topbar-dropdown">

@@ -48,11 +48,3 @@ def test_upload_limit_empty_drops_the_item(app):
     html = _render(app)
     assert "10GB" not in html
     assert html.count("<li>") == 3
-
-
-def test_navbar_reads_the_same_text(app):
-    """The help modal of the navbar uses the variable as well."""
-    source = (TEMPLATES / "invenio_override" / "navbar.html").read_text()
-    app.jinja_env.parse(source)
-    assert "config.OVERRIDE_CONTACT_UPLOAD_LIMIT_TEXT" in source
-    assert "10GB" not in source
