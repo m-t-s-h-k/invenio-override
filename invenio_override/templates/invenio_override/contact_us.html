@@ -1,5 +1,6 @@
 {#
   SPDX-FileCopyrightText: 2020-2026 Graz University of Technology.
+  SPDX-FileCopyrightText: 2026 University of Graz.
   SPDX-License-Identifier: MIT
 #}
 <div class="ui segment">
@@ -19,7 +20,9 @@
     <p>{{ _("We can help with:") }}</p>
     <ul>
       <li>{{ _("Upload your research results, software, preprints, etc.") }}</li>
-      <li>{{ _("Increase upload limit beyond our default policy of 10GB.") }}</li>
+      {%- if config.OVERRIDE_CONTACT_UPLOAD_LIMIT_TEXT %}
+        <li>{{ config.OVERRIDE_CONTACT_UPLOAD_LIMIT_TEXT }}</li>
+      {%- endif %}
       <li>{{ _("Establish contact with data stewards.") }}</li>
       <li>{{ _("Find individual solutions.") }}</li>
     </ul>

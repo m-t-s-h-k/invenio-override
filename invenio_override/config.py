@@ -40,6 +40,14 @@ OVERRIDE_SHOW_RIGHT_CONTACT_EMAIL = True
 OVERRIDE_RIGHT_SECTION_CONTACT_EMAIL = "support@example.com"
 """Contact email displayed in the right section."""
 
+OVERRIDE_CONTACT_UPLOAD_LIMIT_TEXT = _(
+    "Increase upload limit beyond our default policy of 10GB."
+)
+"""The upload limit item of "We can help with:" in the help box.
+
+An instance with another limit sets its own text; an empty value drops
+the item."""
+
 # ============================================================================
 # Frontpage and Resource Overview
 # ============================================================================
