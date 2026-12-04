@@ -1,5 +1,6 @@
 {#
   SPDX-FileCopyrightText: 2020-2026 Graz University of Technology.
+  SPDX-FileCopyrightText: 2026 University of Graz.
   SPDX-License-Identifier: MIT
 #}
 <section class="random-records-frontpage frontpage-tabbed"
@@ -66,7 +67,9 @@
         {% if r.metadata.descriptions %}
           <p class="record-card-description hidden-xs">
             <a href="{{ record_url }}" style="color: inherit; text-decoration: none">
-              {{ r.metadata.descriptions | join(" ") | striptags | safe | truncate(300) }}
+              {#- striptags also decodes entities, so its result is plain text and
+                  has to be escaped again: no "safe" here. #}
+              {{ r.metadata.descriptions | join(" ") | striptags | truncate(300) }}
             </a>
           </p>
         {% endif %}
