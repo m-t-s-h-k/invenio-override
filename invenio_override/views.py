@@ -69,13 +69,21 @@ def index():
     """
     Render the frontpage.
 
-    Fetches the most recent records and renders the frontpage template.
+    With invenio-global-search the frontpage lists the most recent records
+    itself (``recent_uploads.html``). Without it the InvenioRDM list renders
+    them in the browser through the records API, so nothing is searched
+    here: the search below checks no permissions and also returns deleted
+    records, whose tombstone dates the UI serializer cannot format (a
+    deleted record among the newest three made the frontpage fail).
     """
-    records = FrontpageRecordsSearch()[:3].sort("-created").execute()
+    records = []
+    if GLOBAL_SEARCH:
+        hits = FrontpageRecordsSearch()[:3].sort("-created").execute()
+        records = records_serializer(hits)
 
     return render_template(
         "invenio_override/frontpage.html",
-        records=records_serializer(records),
+        records=records,
         global_search=GLOBAL_SEARCH,
     )
 
