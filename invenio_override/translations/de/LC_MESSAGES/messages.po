@@ -8,32 +8,35 @@ msgid ""
 msgstr ""
 "Project-Id-Version: invenio-override 0.0.3\n"
 "Report-Msgid-Bugs-To: repository-support@tugraz.at\n"
-"POT-Creation-Date: 2026-09-08 10:52+0200\n"
+"POT-Creation-Date: 2026-12-09 08:29+0000\n"
 "PO-Revision-Date: 2026-09-22 22:01+0200\n"
 "Last-Translator: \n"
-"Language-Team: de <LL@li.org>\n"
 "Language: de\n"
+"Language-Team: de <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"Generated-By: Babel 2.17.0\n"
-"X-Generator: Poedit 3.8\n"
+"Generated-By: Babel 2.19.0\n"
 
-#: invenio_override/config.py:314
+#: invenio_override/config.py:45
+msgid "Use this dropdown to search across different resource types"
+msgstr "Über diese Auswahl verschiedene Ressourcentypen durchsuchen"
+
+#: invenio_override/config.py:293
 msgid "German"
 msgstr "Deutsch"
 
-#: invenio_override/config.py:327
+#: invenio_override/config.py:306
 msgid "Welcome to The Repository!"
 msgstr "Willkommen im Repository!"
 
-#: invenio_override/ext.py:100
+#: invenio_override/ext.py:98
 msgid "Browse and discover all communities"
 msgstr "Alle Communitys durchsuchen und entdecken"
 
-#: invenio_override/ext.py:103
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/help/search.en.html:15
+#: invenio_override/ext.py:101
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/help/search.en.html:12
 msgid ""
 "This guide explains how to write advanced search queries using easy to "
 "understand examples."
@@ -41,7 +44,7 @@ msgstr ""
 "Diese Anleitung erklärt anhand von leicht verständlichen Beispielen, wie "
 "man erweiterte Suchanfragen schreibt."
 
-#: invenio_override/ext.py:107
+#: invenio_override/ext.py:105
 msgid ""
 "Answers to frequently asked questions about how usage statistics are "
 "collected, anonymized and displayed."
@@ -49,62 +52,62 @@ msgstr ""
 "Antworten auf häufig gestellte Fragen dazu, wie Nutzungsstatistiken "
 "erhoben, anonymisiert und angezeigt werden."
 
-#: invenio_override/ext.py:110 invenio_override/ext.py:111
+#: invenio_override/ext.py:108 invenio_override/ext.py:109
 msgid "Deposit a publication"
 msgstr "Publikation hochladen"
 
-#: invenio_override/ext.py:113 invenio_override/ext.py:116
+#: invenio_override/ext.py:111 invenio_override/ext.py:114
 msgid "Deposit a catalogue record"
 msgstr ""
 
-#: invenio_override/ext.py:119
+#: invenio_override/ext.py:117
 msgid "Manage and publish your openly licensed educational materials"
 msgstr ""
 "Verwalten und veröffentlichen Sie Ihre offen lizenzierten "
 "Bildungsmaterialien"
 
-#: invenio_override/ext.py:122 invenio_override/ext.py:125
+#: invenio_override/ext.py:120 invenio_override/ext.py:123
 msgid "Deposit an educational resource"
 msgstr "Bildungsressource hochladen"
 
-#: invenio_override/ext.py:156
-#: invenio_override/templates/invenio_override/overview.html:10
+#: invenio_override/ext.py:154
+#: invenio_override/templates/invenio_override/overview.html:7
 msgid "Overview"
 msgstr "Übersicht"
 
-#: invenio_override/ext.py:162
+#: invenio_override/ext.py:160
 msgid "My dashboard"
 msgstr "Mein Dashboard"
 
-#: invenio_override/templates/invenio_override/423.html:11
+#: invenio_override/templates/invenio_override/423.html:8
 msgid "Locked"
 msgstr "Gesperrt"
 
-#: invenio_override/templates/invenio_override/423.html:13
+#: invenio_override/templates/invenio_override/423.html:10
 msgid "The resource that is being accessed is locked."
 msgstr "Die angeforderte Ressource ist gesperrt."
 
-#: invenio_override/templates/invenio_override/accounts/accounts_base.html:27
-#: invenio_override/templates/invenio_override/accounts/login_user.html:11
-#: invenio_override/templates/invenio_override/base.html:27
+#: invenio_override/templates/invenio_override/accounts/accounts_base.html:24
+#: invenio_override/templates/invenio_override/accounts/login_user.html:8
+#: invenio_override/templates/invenio_override/base.html:24
 msgid "Invenio"
 msgstr "Invenio"
 
-#: invenio_override/templates/invenio_override/benefits.html:12
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:29
+#: invenio_override/templates/invenio_override/benefits.html:9
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:26
 msgid "Safe"
 msgstr "Sicher"
 
-#: invenio_override/templates/invenio_override/benefits.html:12
+#: invenio_override/templates/invenio_override/benefits.html:9
 msgid "your research is stored safely for the future."
 msgstr "Ihre Forschung wird sicher für die Zukunft gespeichert."
 
-#: invenio_override/templates/invenio_override/benefits.html:15
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:43
+#: invenio_override/templates/invenio_override/benefits.html:12
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:40
 msgid "Trusted"
 msgstr "Vertrauenswürdig"
 
-#: invenio_override/templates/invenio_override/benefits.html:15
+#: invenio_override/templates/invenio_override/benefits.html:12
 msgid ""
 "built and operated by CERN and OpenAIRE to ensure that everyone can join "
 "in Open Science."
@@ -112,12 +115,12 @@ msgstr ""
 "Entwickelt und betrieben von CERN und OpenAIRE, um Open Science für alle "
 "zugänglich zu machen."
 
-#: invenio_override/templates/invenio_override/benefits.html:18
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:57
+#: invenio_override/templates/invenio_override/benefits.html:15
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:54
 msgid "Citeable"
 msgstr "Zitierbar"
 
-#: invenio_override/templates/invenio_override/benefits.html:18
+#: invenio_override/templates/invenio_override/benefits.html:15
 msgid ""
 "every upload is assigned a Digital Object Identifier (DOI), to make them "
 "citable and trackable."
@@ -125,11 +128,11 @@ msgstr ""
 "Jeder Upload erhält eine DOI, um ihn zitierbar und nachverfolgbar zu "
 "machen."
 
-#: invenio_override/templates/invenio_override/benefits.html:21
+#: invenio_override/templates/invenio_override/benefits.html:18
 msgid "No waiting time"
 msgstr "Keine Wartezeit"
 
-#: invenio_override/templates/invenio_override/benefits.html:21
+#: invenio_override/templates/invenio_override/benefits.html:18
 msgid ""
 "Uploads are made available online as soon as you hit publish, and your "
 "DOI is registered within seconds."
@@ -137,11 +140,11 @@ msgstr ""
 "Uploads werden sofort nach der Veröffentlichung online verfügbar gemacht,"
 " und Ihre DOI wird innerhalb von Sekunden registriert."
 
-#: invenio_override/templates/invenio_override/benefits.html:24
+#: invenio_override/templates/invenio_override/benefits.html:21
 msgid "Open or closed"
 msgstr "Offen oder geschlossen"
 
-#: invenio_override/templates/invenio_override/benefits.html:24
+#: invenio_override/templates/invenio_override/benefits.html:21
 msgid ""
 "Share e.g. anonymized clinical trial data with only medical professionals"
 " via our restricted access mode."
@@ -149,35 +152,35 @@ msgstr ""
 "Teilen Sie beispielsweise anonymisierte klinische Studiendaten nur mit "
 "medizinischen Fachkräften über unseren eingeschränkten Zugriffsmodus."
 
-#: invenio_override/templates/invenio_override/benefits.html:27
+#: invenio_override/templates/invenio_override/benefits.html:24
 msgid "Versioning"
 msgstr "Versionierung"
 
-#: invenio_override/templates/invenio_override/benefits.html:27
+#: invenio_override/templates/invenio_override/benefits.html:24
 msgid "Easily update your dataset with our versioning feature."
 msgstr "Aktualisieren Sie Ihr Dataset einfach mit unserer Versionierungsfunktion."
 
-#: invenio_override/templates/invenio_override/benefits.html:30
+#: invenio_override/templates/invenio_override/benefits.html:27
 msgid "Usage statisics"
 msgstr "Nutzungsstatistiken"
 
-#: invenio_override/templates/invenio_override/benefits.html:30
+#: invenio_override/templates/invenio_override/benefits.html:27
 msgid "All uploads display standards compliant usage statistics"
 msgstr "Alle Uploads zeigen standardkonforme Nutzungsstatistiken an."
 
-#: invenio_override/templates/invenio_override/benefits.html:33
+#: invenio_override/templates/invenio_override/benefits.html:30
 msgid "More"
 msgstr "Mehr"
 
-#: invenio_override/templates/invenio_override/communities_frontpage.html:9
-#: invenio_override/templates/invenio_override/navbar.html:162
-#: invenio_override/templates/invenio_override/navbar.html:165
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:17
+#: invenio_override/templates/invenio_override/communities_frontpage.html:6
+#: invenio_override/templates/invenio_override/navbar.html:157
+#: invenio_override/templates/invenio_override/navbar.html:160
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:14
 msgid "Communities"
 msgstr "Communitys"
 
-#: invenio_override/templates/invenio_override/communities_frontpage.html:10
-#: invenio_override/templates/invenio_override/header.html:52
+#: invenio_override/templates/invenio_override/communities_frontpage.html:7
+#: invenio_override/templates/invenio_override/header.html:55
 msgid ""
 "Organize, curate and collaborate on records for your institution, "
 "project, topic or event."
@@ -185,232 +188,228 @@ msgstr ""
 "Organisieren, kuratieren und gemeinsam an Datensätzen für Ihre "
 "Institution, Ihr Projekt, Ihr Thema oder Ihre Veranstaltung arbeiten."
 
-#: invenio_override/templates/invenio_override/communities_frontpage.html:19
+#: invenio_override/templates/invenio_override/communities_frontpage.html:16
 msgid "My communities"
 msgstr "Meine Communitys"
 
-#: invenio_override/templates/invenio_override/communities_frontpage.html:21
-#: invenio_override/templates/invenio_override/communities_frontpage.html:30
+#: invenio_override/templates/invenio_override/communities_frontpage.html:18
+#: invenio_override/templates/invenio_override/communities_frontpage.html:27
 msgid "See all"
 msgstr "Alle anzeigen"
 
-#: invenio_override/templates/invenio_override/communities_frontpage.html:28
-#: invenio_override/templates/invenio_override/recent_uploads.html:17
+#: invenio_override/templates/invenio_override/communities_frontpage.html:25
+#: invenio_override/templates/invenio_override/recent_uploads.html:14
 msgid "New communities"
 msgstr "Neue Community"
 
-#: invenio_override/templates/invenio_override/contact_us.html:9
-#: invenio_override/templates/invenio_override/navbar.html:219
+#: invenio_override/templates/invenio_override/contact_us.html:6
+#: invenio_override/templates/invenio_override/navbar.html:218
 msgid "Need help?"
 msgstr "Brauchen Sie Hilfe?"
 
-#: invenio_override/templates/invenio_override/contact_us.html:13
-#: invenio_override/templates/invenio_override/navbar.html:230
+#: invenio_override/templates/invenio_override/contact_us.html:10
+#: invenio_override/templates/invenio_override/navbar.html:232
 msgid "Contact us"
 msgstr "Kontaktieren Sie uns"
 
-#: invenio_override/templates/invenio_override/contact_us.html:19
-#: invenio_override/templates/invenio_override/navbar.html:236
+#: invenio_override/templates/invenio_override/contact_us.html:16
+#: invenio_override/templates/invenio_override/navbar.html:238
 msgid "Contact our Help Service"
 msgstr "Kontaktieren Sie unseren Hilfsdienst"
 
-#: invenio_override/templates/invenio_override/contact_us.html:22
-#: invenio_override/templates/invenio_override/navbar.html:221
+#: invenio_override/templates/invenio_override/contact_us.html:19
+#: invenio_override/templates/invenio_override/navbar.html:220
 msgid "We can help with:"
 msgstr "Wir können Ihnen helfen bei:"
 
-#: invenio_override/templates/invenio_override/contact_us.html:24
-#: invenio_override/templates/invenio_override/navbar.html:223
+#: invenio_override/templates/invenio_override/contact_us.html:21
+#: invenio_override/templates/invenio_override/navbar.html:222
 msgid "Upload your research results, software, preprints, etc."
 msgstr "Laden Sie Ihre Forschungsergebnisse, Software, Preprints usw. hoch."
 
-#: invenio_override/templates/invenio_override/contact_us.html:25
-#: invenio_override/templates/invenio_override/navbar.html:224
+#: invenio_override/templates/invenio_override/contact_us.html:22
+#: invenio_override/templates/invenio_override/navbar.html:223
 msgid "Increase upload limit beyond our default policy of 10GB."
 msgstr ""
 "Erhöhen Sie das Upload-Limit über unsere Standardrichtlinie von 10 GB "
 "hinaus."
 
-#: invenio_override/templates/invenio_override/contact_us.html:26
-#: invenio_override/templates/invenio_override/navbar.html:225
+#: invenio_override/templates/invenio_override/contact_us.html:23
+#: invenio_override/templates/invenio_override/navbar.html:224
 msgid "Establish contact with data stewards."
 msgstr "Stellen Sie Kontakt zu unseren Data Stewards her."
 
-#: invenio_override/templates/invenio_override/contact_us.html:27
-#: invenio_override/templates/invenio_override/navbar.html:226
+#: invenio_override/templates/invenio_override/contact_us.html:24
+#: invenio_override/templates/invenio_override/navbar.html:225
 msgid "Find individual solutions."
 msgstr "Finden Sie individuelle Lösungen."
 
-#: invenio_override/templates/invenio_override/default_error.html:15
+#: invenio_override/templates/invenio_override/default_error.html:12
 msgid "An unexpected error occurred"
 msgstr ""
 
-#: invenio_override/templates/invenio_override/default_error.html:19
+#: invenio_override/templates/invenio_override/default_error.html:16
 #, python-brace-format
 msgid ""
 "Please contact <a href=\"mailto:{support_email}\">our support</a> to let "
 "us know about this error."
 msgstr ""
 
-#: invenio_override/templates/invenio_override/default_error.html:22
+#: invenio_override/templates/invenio_override/default_error.html:19
 msgid "Please include the following error ID in your message:"
 msgstr ""
 
-#: invenio_override/templates/invenio_override/footer.html:33
+#: invenio_override/templates/invenio_override/footer.html:30
 msgid "Footer navigation"
 msgstr "Fußzeilennavigation"
 
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:12
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:9
 #, python-format
 msgid "Why use the %(title)s?"
 msgstr "Warum %(title)s verwenden?"
 
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:14
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:11
 msgid "View statistics"
 msgstr "Statistiken anzeigen"
 
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:29
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:26
 msgid "permanently available"
 msgstr "dauerhaft verfügbar"
 
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:57
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:54
 msgid "DOI for every upload"
 msgstr "DOI für jeden Upload"
 
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:73
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:70
 msgid "Curated"
 msgstr "Kuratiert"
 
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:73
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:70
 msgid "review before publication"
 msgstr "Überprüfung vor der Veröffentlichung"
 
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:87
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:84
 msgid "Flexible access"
 msgstr "Flexibler Zugang"
 
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:87
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:84
 msgid "open or restricted"
 msgstr "offen oder eingeschränkt"
 
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:101
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:98
 msgid "Versioned"
 msgstr "Versioniert"
 
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:101
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:98
 msgid "update datasets easily"
 msgstr "Datensätze einfach aktualisieren"
 
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:117
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:114
 msgid "Statistics"
 msgstr "Statistiken"
 
-#: invenio_override/templates/invenio_override/frontpage_reasons.html:117
+#: invenio_override/templates/invenio_override/frontpage_reasons.html:114
 msgid "usage stats on every record"
 msgstr "Nutzungsstatistiken für jeden Datensatz"
 
-#: invenio_override/templates/invenio_override/header.html:39
+#: invenio_override/templates/invenio_override/header.html:42
 msgid "Community"
 msgstr "Community"
 
-#: invenio_override/templates/invenio_override/header.html:39
-#: invenio_override/templates/invenio_override/header_frontpage.html:21
-#: invenio_override/templates/invenio_override/header_frontpage.html:159
-#: invenio_override/templates/invenio_override/navbar.html:135
-#: invenio_override/templates/invenio_override/resource_overview.html:37
-#: invenio_override/templates/invenio_override/search_nav.html:15
+#: invenio_override/templates/invenio_override/header.html:42
+#: invenio_override/templates/invenio_override/header_frontpage.html:18
+#: invenio_override/templates/invenio_override/header_frontpage.html:146
+#: invenio_override/templates/invenio_override/navbar.html:132
+#: invenio_override/templates/invenio_override/resource_overview.html:34
+#: invenio_override/templates/invenio_override/search_nav.html:12
 msgid "Publications"
 msgstr "Publikationen"
 
-#: invenio_override/templates/invenio_override/header.html:44
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:18
+#: invenio_override/templates/invenio_override/header.html:47
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:15
 msgid "Manage and publish your research data, publications and other outputs."
 msgstr ""
 "Verwalten und veröffentlichen Sie Ihre Forschungsdaten, Publikationen und"
 " weitere Ergebnisse."
 
-#: invenio_override/templates/invenio_override/header.html:47
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/requests.html:15
+#: invenio_override/templates/invenio_override/header.html:50
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/requests.html:12
 msgid "Manage your open requests and collaborations."
 msgstr "Verwalten Sie Ihre offenen Anfragen und Kooperationen."
 
-#: invenio_override/templates/invenio_override/header.html:49
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:18
+#: invenio_override/templates/invenio_override/header.html:52
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:15
 msgid "Manage your communities and collaborate with others."
 msgstr "Verwalten Sie Ihre Communitys und arbeiten Sie mit anderen zusammen."
 
-#: invenio_override/templates/invenio_override/header.html:55
+#: invenio_override/templates/invenio_override/header.html:58
 msgid "Create a community to organize and share your research outputs."
 msgstr ""
-"Erstellen Sie eine Community, um Ihre Forschungsergebnisse zu organisieren "
-"und zu teilen."
-
-#: invenio_override/templates/invenio_override/header.html:58
-msgid "Browse and manage this community's records, members and requests."
-msgstr ""
-"Durchsuchen und verwalten Sie die Datensätze, Mitglieder und Anfragen dieser "
-"Community."
+"Erstellen Sie eine Community, um Ihre Forschungsergebnisse zu "
+"organisieren und zu teilen."
 
 #: invenio_override/templates/invenio_override/header.html:61
+msgid "Browse and manage this community's records, members and requests."
+msgstr ""
+"Durchsuchen und verwalten Sie die Datensätze, Mitglieder und Anfragen "
+"dieser Community."
+
+#: invenio_override/templates/invenio_override/header.html:64
 msgid "Manage your profile, security and connected applications."
 msgstr "Verwalten Sie Ihr Profil, Ihre Sicherheit und verbundene Anwendungen."
 
-#: invenio_override/templates/invenio_override/header.html:63
+#: invenio_override/templates/invenio_override/header.html:66
 msgid "Search and discover scientific publications from TU Graz."
 msgstr "Wissenschaftliche Publikationen der TU Graz suchen und entdecken."
 
-#: invenio_override/templates/invenio_override/header.html:65
+#: invenio_override/templates/invenio_override/header.html:68
 msgid "Search and discover open educational resources."
 msgstr "Offene Bildungsressourcen suchen und entdecken."
 
-#: invenio_override/templates/invenio_override/header_frontpage.html:13
-#: invenio_override/templates/invenio_override/header_frontpage.html:141
-#: invenio_override/templates/invenio_override/navbar.html:133
-#: invenio_override/templates/invenio_override/resource_overview.html:20
-#: invenio_override/templates/invenio_override/search.html:8
-#: invenio_override/templates/invenio_override/search_nav.html:13
+#: invenio_override/templates/invenio_override/header_frontpage.html:10
+#: invenio_override/templates/invenio_override/header_frontpage.html:128
+#: invenio_override/templates/invenio_override/navbar.html:130
+#: invenio_override/templates/invenio_override/resource_overview.html:17
+#: invenio_override/templates/invenio_override/search.html:5
+#: invenio_override/templates/invenio_override/search_nav.html:10
 msgid "Research Results"
 msgstr "Forschungsergebnisse"
 
-#: invenio_override/templates/invenio_override/datamodels/lom_uploads.html:13
-#: invenio_override/templates/invenio_override/header_frontpage.html:30
-#: invenio_override/templates/invenio_override/header_frontpage.html:179
-#: invenio_override/templates/invenio_override/navbar.html:138
-#: invenio_override/templates/invenio_override/resource_overview.html:52
-#: invenio_override/templates/invenio_override/search_nav.html:18
+#: invenio_override/templates/invenio_override/datamodels/lom_uploads.html:10
+#: invenio_override/templates/invenio_override/header_frontpage.html:27
+#: invenio_override/templates/invenio_override/header_frontpage.html:166
+#: invenio_override/templates/invenio_override/navbar.html:135
+#: invenio_override/templates/invenio_override/resource_overview.html:49
+#: invenio_override/templates/invenio_override/search_nav.html:15
 msgid "Educational Resources"
 msgstr "Bildungsinhalte"
 
-#: invenio_override/templates/invenio_override/header_frontpage.html:39
-#: invenio_override/templates/invenio_override/search_nav.html:21
+#: invenio_override/templates/invenio_override/header_frontpage.html:36
+#: invenio_override/templates/invenio_override/search_nav.html:18
 msgid "All"
 msgstr "Alle"
 
-#: invenio_override/templates/invenio_override/header_frontpage.html:49
+#: invenio_override/templates/invenio_override/header_frontpage.html:46
 msgid "Search repository"
 msgstr "Repository durchsuchen"
 
-#: invenio_override/templates/invenio_override/header_frontpage.html:117
-msgid "Use this dropdown to search across different resource types"
-msgstr "Über diese Auswahl verschiedene Ressourcentypen durchsuchen"
-
-#: invenio_override/templates/invenio_override/header_frontpage.html:127
+#: invenio_override/templates/invenio_override/header_frontpage.html:114
 msgid "Search research results"
 msgstr "Forschungsergebnisse suchen"
 
-#: invenio_override/templates/invenio_override/header_frontpage.html:147
+#: invenio_override/templates/invenio_override/header_frontpage.html:134
 msgid "Search publications"
 msgstr "Publikationen suchen"
 
-#: invenio_override/templates/invenio_override/header_frontpage.html:166
+#: invenio_override/templates/invenio_override/header_frontpage.html:153
 msgid "Search educational resources"
 msgstr "Bildungsressourcen suchen"
 
-#: invenio_override/templates/invenio_override/help.html:9
+#: invenio_override/templates/invenio_override/help.html:6
 msgid "Help & Support"
 msgstr "Hilfe & Support"
 
-#: invenio_override/templates/invenio_override/help.html:10
+#: invenio_override/templates/invenio_override/help.html:7
 msgid ""
 "Use the options below to get in touch with our team or learn how to get "
 "the most out of the search."
@@ -418,127 +417,123 @@ msgstr ""
 "Nutzen Sie die folgenden Optionen, um mit unserem Team in Kontakt zu "
 "treten oder zu erfahren, wie Sie die Suche optimal nutzen."
 
-#: invenio_override/templates/invenio_override/help.html:19
-#: invenio_override/templates/invenio_override/navbar.html:191
+#: invenio_override/templates/invenio_override/help.html:16
+#: invenio_override/templates/invenio_override/navbar.html:186
 msgid "Contact"
 msgstr "Kontakt"
 
-#: invenio_override/templates/invenio_override/help.html:20
+#: invenio_override/templates/invenio_override/help.html:17
 msgid "Get in touch with our team."
 msgstr "Nehmen Sie Kontakt mit unserem Team auf."
 
-#: invenio_override/templates/invenio_override/help.html:27
-#: invenio_override/templates/invenio_override/navbar.html:175
+#: invenio_override/templates/invenio_override/help.html:24
+#: invenio_override/templates/invenio_override/navbar.html:170
 msgid "Search Guide"
 msgstr "Suchanleitung"
 
-#: invenio_override/templates/invenio_override/help.html:28
+#: invenio_override/templates/invenio_override/help.html:25
 msgid "Learn how to search effectively."
 msgstr "Erfahren Sie, wie Sie effektiv suchen."
 
-#: invenio_override/templates/invenio_override/help.html:38
-#: invenio_override/templates/invenio_override/navbar.html:186
+#: invenio_override/templates/invenio_override/help.html:35
+#: invenio_override/templates/invenio_override/navbar.html:181
 msgid "File formats"
 msgstr "Dateiformate"
 
-#: invenio_override/templates/invenio_override/help.html:39
+#: invenio_override/templates/invenio_override/help.html:36
 msgid "Recommended formats for long-term preservation."
 msgstr "Empfohlene Formate für die Langzeitarchivierung."
 
-#: invenio_override/templates/invenio_override/navbar.html:122
+#: invenio_override/templates/invenio_override/navbar.html:119
 msgid "Menu"
 msgstr ""
 
-#: invenio_override/templates/invenio_override/navbar.html:129
+#: invenio_override/templates/invenio_override/navbar.html:126
 msgid "Dashboard"
 msgstr "Übersicht"
 
-#: invenio_override/templates/invenio_override/navbar.html:140
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/requests.html:14
+#: invenio_override/templates/invenio_override/navbar.html:137
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/requests.html:11
 msgid "Requests"
 msgstr "Anfragen"
 
-#: invenio_override/templates/invenio_override/navbar.html:142
-msgid "Open requests"
-msgstr "Offene Anfragen"
-
-#: invenio_override/templates/invenio_override/navbar.html:144
+#: invenio_override/templates/invenio_override/navbar.html:139
 msgid "Curation Requests"
 msgstr "Kuratierungsanfragen"
 
-#: invenio_override/templates/invenio_override/navbar.html:147
+#: invenio_override/templates/invenio_override/navbar.html:142
 msgid "Upload Research Result"
 msgstr "Forschungsergebnis hochladen"
 
-#: invenio_override/templates/invenio_override/navbar.html:149
+#: invenio_override/templates/invenio_override/navbar.html:144
 msgid "Upload Publication"
 msgstr "Publikation hochladen"
 
-#: invenio_override/templates/invenio_override/navbar.html:152
+#: invenio_override/templates/invenio_override/navbar.html:147
 msgid "Upload Educational Resource"
 msgstr "Bildungsinhalt hochladen"
 
-#: invenio_override/templates/invenio_override/navbar.html:156
+#: invenio_override/templates/invenio_override/navbar.html:151
 msgid "Log in for more features"
 msgstr "Anmelden für weitere Funktionen"
 
-#: invenio_override/templates/invenio_override/navbar.html:166
+#: invenio_override/templates/invenio_override/navbar.html:161
 msgid "All Communities"
 msgstr "Alle Communitys"
 
-#: invenio_override/templates/invenio_override/navbar.html:167
+#: invenio_override/templates/invenio_override/navbar.html:162
 msgid "New Community"
 msgstr "Neue Community"
 
-#: invenio_override/templates/invenio_override/navbar.html:172
+#: invenio_override/templates/invenio_override/navbar.html:167
 msgid "Help"
 msgstr "Hilfe"
 
-#: invenio_override/templates/invenio_override/navbar.html:180
+#: invenio_override/templates/invenio_override/navbar.html:175
 msgid "Manual"
 msgstr "Handbuch"
 
-#: invenio_override/templates/invenio_override/navbar.html:198
+#: invenio_override/templates/invenio_override/navbar.html:197
 msgid "Administration"
 msgstr "Administration"
 
-#: invenio_override/templates/invenio_override/navbar.html:241
+#: invenio_override/templates/invenio_override/navbar.html:243
 msgid "Close"
 msgstr "Schließen"
 
-#: invenio_override/templates/invenio_override/overview.html:11
+#: invenio_override/templates/invenio_override/overview.html:8
 msgid "Manage your uploads, communities and requests."
 msgstr "Verwalten Sie Ihre Uploads, Communitys und Anfragen."
 
-#: invenio_override/templates/invenio_override/recent_uploads.html:9
+#: invenio_override/templates/invenio_override/recent_uploads.html:6
 msgid "Recent uploads and new communities"
 msgstr "Neueste Uploads und neue Communitys"
 
-#: invenio_override/templates/invenio_override/recent_uploads.html:15
+#: invenio_override/templates/invenio_override/recent_uploads.html:12
 msgid "Recent uploads"
 msgstr "Neueste Uploads"
 
-#: invenio_override/templates/invenio_override/recent_uploads.html:23
+#: invenio_override/templates/invenio_override/recent_uploads.html:20
 msgid "All uploads"
 msgstr "Alle Uploads"
 
-#: invenio_override/templates/invenio_override/recent_uploads.html:28
+#: invenio_override/templates/invenio_override/recent_uploads.html:25
 msgid "All communities"
 msgstr "Alle Community"
 
-#: invenio_override/templates/invenio_override/recent_uploads.html:37
+#: invenio_override/templates/invenio_override/recent_uploads.html:34
 msgid "Explore Research Results available in the repository."
 msgstr "Forschungsergebnisse im Repository entdecken."
 
-#: invenio_override/templates/invenio_override/recent_uploads.html:39
+#: invenio_override/templates/invenio_override/recent_uploads.html:36
 msgid "There are no public records to show."
 msgstr "Es sind keine öffentlich zugänglichen Datensätze vorhanden."
 
-#: invenio_override/templates/invenio_override/recent_uploads.html:77
+#: invenio_override/templates/invenio_override/recent_uploads.html:74
 msgid "Uploaded on"
 msgstr "Hochgeladen am"
 
-#: invenio_override/templates/invenio_override/resource_overview.html:22
+#: invenio_override/templates/invenio_override/resource_overview.html:19
 msgid ""
 "Research results is the collective term for all the results of a research"
 " project. They describe the data, source code and all digital objects on "
@@ -555,15 +550,15 @@ msgstr ""
 "Möglichkeit, Forschungsergebnisse zum Repository hinzuzufügen, aber auch "
 "nach den Ergebnissen anderer Personen zu suchen."
 
-#: invenio_override/templates/invenio_override/resource_overview.html:26
+#: invenio_override/templates/invenio_override/resource_overview.html:23
 msgid "Search for research results"
 msgstr "Nach Forschungsergebnissen suchen"
 
-#: invenio_override/templates/invenio_override/resource_overview.html:29
+#: invenio_override/templates/invenio_override/resource_overview.html:26
 msgid "Upload research results"
 msgstr "Forschungsergebnisse hochladen"
 
-#: invenio_override/templates/invenio_override/resource_overview.html:39
+#: invenio_override/templates/invenio_override/resource_overview.html:36
 msgid ""
 "The section of publications covers citations from several areas. Open "
 "Access papers are imported from Pure. Publications from Open Access "
@@ -578,11 +573,11 @@ msgstr ""
 "Publikum zugänglich gemacht.  Der folgende Link bietet die Möglichkeit, "
 "unter den Publikationen zu suchen."
 
-#: invenio_override/templates/invenio_override/resource_overview.html:43
+#: invenio_override/templates/invenio_override/resource_overview.html:40
 msgid "Search for publications"
 msgstr "Nach Publikationen suchen"
 
-#: invenio_override/templates/invenio_override/resource_overview.html:54
+#: invenio_override/templates/invenio_override/resource_overview.html:51
 msgid ""
 "In this area, you can upload your openly licensed educational content "
 "(OER, Open Educational Resources) and search for educational resources "
@@ -599,112 +594,112 @@ msgstr ""
 "hochzuladen, ist ein OER-Zertifikat und die Aktivierung Ihres Accounts "
 "erforderlich."
 
-#: invenio_override/templates/invenio_override/resource_overview.html:58
+#: invenio_override/templates/invenio_override/resource_overview.html:55
 msgid "Search for educational resources"
 msgstr "Nach Bildungsressourcen suchen"
 
-#: invenio_override/templates/invenio_override/resource_overview.html:61
+#: invenio_override/templates/invenio_override/resource_overview.html:58
 msgid "Upload educational resources"
 msgstr "Bildungsressourcen hochladen"
 
-#: invenio_override/templates/invenio_override/search.html:9
+#: invenio_override/templates/invenio_override/search.html:6
 msgid "Search and discover research outputs, datasets, publications, and more."
 msgstr ""
 "Forschungsergebnisse, Datensätze, Publikationen und mehr suchen und "
 "entdecken."
 
-#: invenio_override/templates/invenio_override/search_nav.html:38
+#: invenio_override/templates/invenio_override/search_nav.html:35
 msgid "Search type"
 msgstr "Suchtyp"
 
-#: invenio_override/templates/invenio_override/search_nav.html:53
+#: invenio_override/templates/invenio_override/search_nav.html:50
 msgid "Search..."
 msgstr ""
 
-#: invenio_override/templates/invenio_override/search_nav.html:56
-#: invenio_override/templates/invenio_override/search_nav.html:64
+#: invenio_override/templates/invenio_override/search_nav.html:53
+#: invenio_override/templates/invenio_override/search_nav.html:61
 msgid "Search"
 msgstr "Suchen"
 
-#: invenio_override/templates/invenio_override/search_nav.html:60
+#: invenio_override/templates/invenio_override/search_nav.html:57
 msgid "Clear search"
 msgstr ""
 
-#: invenio_override/templates/invenio_override/accounts/header_login.html:13
-#: invenio_override/templates/invenio_override/accounts/register_user.html:69
+#: invenio_override/templates/invenio_override/accounts/header_login.html:10
+#: invenio_override/templates/invenio_override/accounts/register_user.html:66
 msgid "Sign up"
 msgstr "Registrieren"
 
-#: invenio_override/templates/invenio_override/accounts/header_login.html:18
+#: invenio_override/templates/invenio_override/accounts/header_login.html:15
 msgid "Log in"
 msgstr "Anmelden"
 
-#: invenio_override/templates/invenio_override/accounts/header_login.html:39
+#: invenio_override/templates/invenio_override/accounts/header_login.html:36
 msgid "Sign out"
 msgstr "Abmelden"
 
-#: invenio_override/templates/invenio_override/accounts/login_user.html:14
+#: invenio_override/templates/invenio_override/accounts/login_user.html:11
 msgid "Log in to"
 msgstr "Anmelden bei"
 
-#: invenio_override/templates/invenio_override/accounts/login_user.html:15
+#: invenio_override/templates/invenio_override/accounts/login_user.html:12
 msgid "Access and manage your research data."
 msgstr "Auf Ihre Forschungsdaten zugreifen und diese verwalten."
 
-#: invenio_override/templates/invenio_override/accounts/login_user.html:25
+#: invenio_override/templates/invenio_override/accounts/login_user.html:22
 msgid "Back to main page"
 msgstr "Zurück zur Hauptseite"
 
-#: invenio_override/templates/invenio_override/accounts/login_user.html:34
-#: invenio_override/templates/invenio_override/accounts/login_user.html:52
+#: invenio_override/templates/invenio_override/accounts/login_user.html:31
+#: invenio_override/templates/invenio_override/accounts/login_user.html:49
 #, python-format
 msgid "Log in with %(title)s"
 msgstr "Anmelden mit %(title)s"
 
-#: invenio_override/templates/invenio_override/accounts/login_user.html:66
+#: invenio_override/templates/invenio_override/accounts/login_user.html:63
 msgid "Log in with eduGAIN"
 msgstr "Anmelden mit eduGAIN"
 
-#: invenio_override/templates/invenio_override/accounts/login_user.html:74
-#: invenio_override/templates/invenio_override/accounts/register_user.html:45
+#: invenio_override/templates/invenio_override/accounts/login_user.html:71
+#: invenio_override/templates/invenio_override/accounts/register_user.html:42
 msgid "Or"
 msgstr "Oder"
 
-#: invenio_override/templates/invenio_override/accounts/login_user.html:86
+#: invenio_override/templates/invenio_override/accounts/login_user.html:83
 msgid "Log in with repository credentials"
 msgstr "Mit Repository-Zugangsdaten anmelden"
 
-#: invenio_override/templates/invenio_override/accounts/login_user.html:100
+#: invenio_override/templates/invenio_override/accounts/login_user.html:97
 msgid "Log In"
 msgstr "Anmelden"
 
-#: invenio_override/templates/invenio_override/accounts/login_user.html:104
+#: invenio_override/templates/invenio_override/accounts/login_user.html:101
 msgid "Forgot password?"
 msgstr "Passwort vergessen?"
 
-#: invenio_override/templates/invenio_override/accounts/register_user.html:13
+#: invenio_override/templates/invenio_override/accounts/register_user.html:10
 msgid "Create an Account"
 msgstr "Ein Konto erstellen"
 
-#: invenio_override/templates/invenio_override/accounts/register_user.html:14
+#: invenio_override/templates/invenio_override/accounts/register_user.html:11
 msgid "Join the research data management platform."
 msgstr "Der Forschungsdatenverwaltungsplattform beitreten."
 
-#: invenio_override/templates/invenio_override/accounts/register_user.html:23
+#: invenio_override/templates/invenio_override/accounts/register_user.html:20
 msgid "Citeable. Discoverable."
 msgstr "Zitierbar. Auffindbar."
 
-#: invenio_override/templates/invenio_override/accounts/register_user.html:24
+#: invenio_override/templates/invenio_override/accounts/register_user.html:21
 msgid ""
 "Uploads get a Digital Object Identifier (DOI) to make them easily and "
 "uniquely citeable."
 msgstr "Uploads erhalten eine DOI, die sie leicht und eindeutig zitierbar macht."
 
-#: invenio_override/templates/invenio_override/accounts/register_user.html:25
+#: invenio_override/templates/invenio_override/accounts/register_user.html:22
 msgid "Communities."
 msgstr "Communities"
 
-#: invenio_override/templates/invenio_override/accounts/register_user.html:27
+#: invenio_override/templates/invenio_override/accounts/register_user.html:24
 msgid ""
 "Accept or reject uploads to your own community (e.g workshops, EU "
 "projects, institutions or entire disciplines)."
@@ -712,11 +707,11 @@ msgstr ""
 "Akzeptieren oder lehnen Sie Uploads in Ihrer eigenen Community ab (z. B. "
 "Workshops, EU-Projekte, Institutionen oder ganze Disziplinen)."
 
-#: invenio_override/templates/invenio_override/accounts/register_user.html:29
+#: invenio_override/templates/invenio_override/accounts/register_user.html:26
 msgid "Trusted Research Data Management"
 msgstr "Vertrauenswürdiges Forschungsdatenmanagement"
 
-#: invenio_override/templates/invenio_override/accounts/register_user.html:30
+#: invenio_override/templates/invenio_override/accounts/register_user.html:27
 msgid ""
 "Built on top of institutions expertise in managing of the research data "
 "from the Shared RDM."
@@ -724,61 +719,61 @@ msgstr ""
 "Basierend auf der Expertise von Institutionen im Umgang mit "
 "Forschungsdaten aus dem Shared RDM."
 
-#: invenio_override/templates/invenio_override/accounts/register_user.html:39
+#: invenio_override/templates/invenio_override/accounts/register_user.html:36
 #, python-format
 msgid "Sign up with %(title)s"
 msgstr "Registrieren mit %(title)s"
 
-#: invenio_override/templates/invenio_override/accounts/register_user.html:54
+#: invenio_override/templates/invenio_override/accounts/register_user.html:51
 msgid "Sign up with repository credentials"
 msgstr "Mit Repository-Zugangsdaten registrieren"
 
-#: invenio_override/templates/invenio_override/datamodels/lom_uploads.html:14
+#: invenio_override/templates/invenio_override/datamodels/lom_uploads.html:11
 msgid "Manage and publish your openly licensed educational materials."
 msgstr ""
 "Verwalten und veröffentlichen Sie Ihre offen lizenzierten "
 "Bildungsmaterialien."
 
-#: invenio_override/templates/invenio_override/datamodels/lom_uploads.html:21
-#: invenio_override/templates/invenio_override/datamodels/lom_uploads.html:32
-#: invenio_override/templates/invenio_override/datamodels/marc21_uploads.html:21
-#: invenio_override/templates/invenio_override/datamodels/marc21_uploads.html:32
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/records/deposit.html:25
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:30
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:34
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:46
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:50
+#: invenio_override/templates/invenio_override/datamodels/lom_uploads.html:18
+#: invenio_override/templates/invenio_override/datamodels/lom_uploads.html:29
+#: invenio_override/templates/invenio_override/datamodels/marc21_uploads.html:18
+#: invenio_override/templates/invenio_override/datamodels/marc21_uploads.html:29
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/records/deposit.html:22
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:27
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:31
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:43
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:47
 msgid "New upload"
 msgstr "Neuer Upload"
 
-#: invenio_override/templates/invenio_override/datamodels/lom_uploads.html:22
-#: invenio_override/templates/invenio_override/datamodels/lom_uploads.html:33
+#: invenio_override/templates/invenio_override/datamodels/lom_uploads.html:19
+#: invenio_override/templates/invenio_override/datamodels/lom_uploads.html:30
 msgid "Share your educational resources"
 msgstr "Teilen Sie Ihre Bildungsressourcen"
 
-#: invenio_override/templates/invenio_override/datamodels/marc21_uploads.html:13
+#: invenio_override/templates/invenio_override/datamodels/marc21_uploads.html:10
 msgid "Publication Uploads"
 msgstr "Publikations-Uploads"
 
-#: invenio_override/templates/invenio_override/datamodels/marc21_uploads.html:14
+#: invenio_override/templates/invenio_override/datamodels/marc21_uploads.html:11
 msgid "Manage and publish your scientific publications."
 msgstr "Verwalten und veröffentlichen Sie Ihre wissenschaftlichen Publikationen."
 
-#: invenio_override/templates/invenio_override/datamodels/marc21_uploads.html:22
-#: invenio_override/templates/invenio_override/datamodels/marc21_uploads.html:33
+#: invenio_override/templates/invenio_override/datamodels/marc21_uploads.html:19
+#: invenio_override/templates/invenio_override/datamodels/marc21_uploads.html:30
 msgid "Share your scientific publications"
 msgstr "Teilen Sie Ihre wissenschaftlichen Publikationen"
 
-#: invenio_override/templates/semantic-ui/invenio_administration/base.html:25
+#: invenio_override/templates/semantic-ui/invenio_administration/base.html:22
 msgid "Side menu"
 msgstr ""
 
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/help/search.de.html:14
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/help/search.en.html:14
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/help/search.de.html:11
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/help/search.en.html:11
 msgid "Search guide"
 msgstr "Suchanleitung"
 
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/help/search.de.html:15
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/help/search.de.html:12
 msgid ""
 "Diese Anleitung erklärt anhand von leicht verständlichen Beispielen, wie "
 "man erweiterte Suchanfragen schreibt."
@@ -786,61 +781,61 @@ msgstr ""
 "Diese Anleitung erklärt anhand von leicht verständlichen Beispielen, wie "
 "man erweiterte Suchanfragen schreibt."
 
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/records/deposit.html:22
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/records/deposit.html:19
 msgid "New version"
 msgstr "Neue Version"
 
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/records/deposit.html:23
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/records/deposit.html:20
 msgid "Fill in the details for the new version of this record."
 msgstr "Füllen Sie die Details für die neue Version dieses Datensatzes aus."
 
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/records/deposit.html:26
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/records/deposit.html:23
 msgid "Complete the form below to share your research output."
 msgstr "Füllen Sie das Formular aus, um Ihre Forschungsergebnisse zu teilen."
 
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/records/deposit.html:28
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/records/deposit.html:25
 msgid "Edit upload"
 msgstr "Upload bearbeiten"
 
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/records/deposit.html:29
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/records/deposit.html:26
 msgid "Update the metadata and files for this record."
 msgstr "Aktualisieren Sie die Metadaten und Dateien für diesen Datensatz."
 
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:31
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:35
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:51
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:55
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:28
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:32
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:48
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:52
 msgid "New community"
 msgstr "Neue Community"
 
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:36
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:56
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:33
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/communities.html:53
 msgid "Create a shared space"
 msgstr "Einen gemeinsamen Bereich erstellen"
 
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:17
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:14
 msgid "Uploads"
 msgstr "Uploads"
 
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:35
-#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:51
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:32
+#: invenio_override/templates/semantic-ui/invenio_app_rdm/users/uploads.html:48
 msgid "Share your research"
 msgstr "Forschung teilen"
 
-#: invenio_override/templates/semantic-ui/invenio_theme/page_settings.html:13
-#: invenio_override/templates/semantic-ui/invenio_theme/page_settings.html:26
+#: invenio_override/templates/semantic-ui/invenio_theme/page_settings.html:10
+#: invenio_override/templates/semantic-ui/invenio_theme/page_settings.html:23
 msgid "Settings"
 msgstr "Einstellungen"
 
-#: invenio_override/templates/semantic-ui/invenio_theme/page_settings.html:17
+#: invenio_override/templates/semantic-ui/invenio_theme/page_settings.html:14
 msgid "My account"
 msgstr "Mein Konto"
 
-#: invenio_override/templates/semantic-ui/invenio_theme/page_settings.html:18
+#: invenio_override/templates/semantic-ui/invenio_theme/page_settings.html:15
 msgid "Manage your profile, preferences and account settings."
 msgstr "Verwalten Sie Ihr Profil, Ihre Einstellungen und Kontooptionen."
 
-#: invenio_override/templates/semantic-ui/invenio_theme/page_settings.html:23
+#: invenio_override/templates/semantic-ui/invenio_theme/page_settings.html:20
 msgid "Account settings"
 msgstr "Kontoeinstellungen"
 
@@ -1066,4 +1061,7 @@ msgstr "Kontoeinstellungen"
 
 #~ msgid "This is the demo instance of the Repository."
 #~ msgstr "Dies ist die Demoinstanz des Repositories."
+
+#~ msgid "Open requests"
+#~ msgstr "Offene Anfragen"
 
