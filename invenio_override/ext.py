@@ -9,6 +9,7 @@ from flask_login import login_required
 from invenio_i18n import lazy_gettext as _
 
 from . import config
+from .login import login_next
 from .views import (
     blueprint,
     default_error_handler,
@@ -45,6 +46,10 @@ class InvenioOverride(object):
             blueprint.add_url_rule(
                 path, endpoint=endpoint, view_func=make_redirect(target, endpoint)
             )
+
+        @app.context_processor
+        def inject_login_next():
+            return {"override_login_next": login_next}
 
         @app.context_processor
         def inject_visibility():

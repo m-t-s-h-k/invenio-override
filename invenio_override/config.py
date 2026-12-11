@@ -78,6 +78,11 @@ OVERRIDE_REASONS_PARTNER = "CERN"
 OVERRIDE_REASONS_BG = None
 """CSS background for the 'Why use X?' reasons strip (e.g. 'linear-gradient(120deg, #5e5e5e 0%, #727272 100%)'). None = use Less variable @footerBottomBackground."""
 
+OVERRIDE_LOGIN_DEFAULT_NEXT = None
+"""Where the login buttons send the user after signing in when the login page
+has no ``next``, or only ``next=/`` (the frontpage's "Log in" link), e.g.
+"/me/overview". None = keep ``next`` as it is."""
+
 OVERRIDE_LOGIN_OAUTH_PROVIDERS = None
 """OAuth provider keys to show on the login page (e.g. ['keycloak_mug']).
 None = show all providers configured in OAUTHCLIENT_REMOTE_APPS."""

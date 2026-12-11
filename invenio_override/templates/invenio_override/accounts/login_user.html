@@ -16,6 +16,7 @@
   {%- set _flash_html = flashed_messages() %}
   {%- set _allowed = config.get("OVERRIDE_LOGIN_OAUTH_PROVIDERS") %}
   {%- set _has_sso = config.OAUTHCLIENT_REMOTE_APPS and (_allowed is none or _allowed | length > 0) %}
+  {%- set next_url = override_login_next() if override_login_next is defined else request.args.get('next') %}
   <div class="ui container">
     <div class="login-page-container">
       <div class="login-card">
@@ -45,7 +46,7 @@
             {%- for name, app in config.OAUTHCLIENT_REMOTE_APPS.items() %}
               {%- if _allowed is none or name in _allowed %}
                 <a class="login-sso-button"
-                   href="{{ url_for('invenio_oauthclient.login', remote_app=name, next=request.args.get('next') or request.referrer) }}">
+                   href="{{ url_for('invenio_oauthclient.login', remote_app=name, next=next_url or request.referrer) }}">
                   <span>{{ _('Log in with %(title)s', title=app['title']) }}</span>
                   {%- if config.OVERRIDE_OAUTH_ICON %}
                     <img src="{{ url_for('static', filename=config.OVERRIDE_OAUTH_ICON) }}"
@@ -57,7 +58,7 @@
             {%- endfor %}
           {%- endif %}
           {% if config.EDUGAIN_LOGIN_ENABLED %}
-            {% set return_url = url_for('invenio_edugain.authn_request', next=next_url, _external=True) %}
+            {% set return_url = url_for('invenio_edugain.authn_request', next=next_url or '/', _external=True) %}
             <a class="login-sso-button"
                href="{{ url_for('invenio_edugain.login_discover', **{'return': return_url}) }}">
               <span>{{ _("Log in with eduGAIN") }}</span>
